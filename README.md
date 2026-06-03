@@ -2,7 +2,9 @@
 
 ### A Full-Stack Luxury Watch Browsing & Management Platform
 
-> Project is feature-complete. Final testing and documentation improvements are in progress.
+> Project was originally a semester long group project with 4 other members. I served as the technical Manager and team lead.
+
+> I also added many additional features such as integrating a database to replace basic CSV and password hashing. For full list see `My Contrbutions` section.
 
 ## Overview
 
